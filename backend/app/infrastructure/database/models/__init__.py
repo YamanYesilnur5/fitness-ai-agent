@@ -9,6 +9,7 @@ from app.infrastructure.database.models.fitness import (
     WorkoutSessionORM,
 )
 from app.infrastructure.database.models.goal import GoalORM
+from app.infrastructure.database.models.ingestion import ImportJobORM, RawPayloadORM
 from app.infrastructure.database.models.nutrition import MealORM, NutritionPlanORM
 from app.infrastructure.database.models.progress import (
     DailySummaryORM,
@@ -40,4 +41,6 @@ __all__ = [
     "RecommendationORM",
     "ConversationORM",
     "MessageORM",
+    "ImportJobORM",
+    "RawPayloadORM",
 ]
